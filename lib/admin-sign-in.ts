@@ -14,6 +14,7 @@ export const ADMIN_EMAILS: readonly string[] = [
   "dnmehta@wisc.edu",
   "kate.prehn@wisc.edu",
   "megan.nufer@smartersorting.com",
+  "betsy.lundgren@wisc.edu",
 ];
 
 const ADMIN_ROLES = "(admin,super_admin)";
